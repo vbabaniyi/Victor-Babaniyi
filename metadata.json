@@ -1,0 +1,5 @@
+{
+  "name": "The Socratic Tutor",
+  "description": "An intelligent AI tutor that uses the Socratic method to guide students to answers through questioning, strictly preventing cheating while fostering deep learning.",
+  "requestFramePermissions": []
+}
